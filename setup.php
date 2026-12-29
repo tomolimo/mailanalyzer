@@ -26,11 +26,11 @@ along with this plugin. If not, see <http://www.gnu.org/licenses/>.
 --------------------------------------------------------------------------
  */
 
-define("PLUGIN_MAILANALYZER_VERSION", "4.0.2");
+define("PLUGIN_MAILANALYZER_VERSION", "4.1.0");
 // Minimal GLPI version, inclusive
 define('PLUGIN_MAILANALYZER_MIN_GLPI', '11.0');
 // Maximum GLPI version, exclusive
-define('PLUGIN_MAILANALYZER_MAX_GLPI', '11.1');
+define('PLUGIN_MAILANALYZER_MAX_GLPI', '12.1');
 
 /**
  * Summary of plugin_init_mailanalyzer
@@ -97,7 +97,7 @@ function plugin_mailanalyzer_check_prerequisites()
 {
     if (
         version_compare(GLPI_VERSION, PLUGIN_MAILANALYZER_MIN_GLPI, 'lt')
-        && version_compare(GLPI_VERSION, PLUGIN_MAILANALYZER_MAX_GLPI, 'ge')
+        || version_compare(GLPI_VERSION, PLUGIN_MAILANALYZER_MAX_GLPI, 'ge')
     ) {
         echo "This plugin requires GLPI >= " . PLUGIN_MAILANALYZER_MIN_GLPI . " and < " . PLUGIN_MAILANALYZER_MAX_GLPI;
         return false;
