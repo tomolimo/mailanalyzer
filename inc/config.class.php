@@ -59,7 +59,7 @@ class PluginMailanalyzerConfig extends CommonDBTM
     {
         $config = Config::getConfigurationValues('plugin:mailanalyzer');
 
-        echo "<form name='form' action=\"" . Toolbox::getItemTypeFormURL('Config') . "\" method='post' data-track-changes='true'>";
+        echo "<form name='form' action=\"" . Config::getFormURL() . "\" method='post' data-track-changes='true'>";
         echo "<div class='center' id='tabsbody'>";
         echo "<table class='tab_cadre_fixe'>";
 

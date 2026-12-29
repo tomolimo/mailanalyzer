@@ -26,7 +26,9 @@ along with this plugin. If not, see <http://www.gnu.org/licenses/>.
 --------------------------------------------------------------------------
  */
 
-include("../../../inc/includes.php");
+if (!defined('GLPI_ROOT')) {
+    include("../../../inc/includes.php");
+}
 
 /** @var array $CFG_GLPI */
 global $CFG_GLPI;
